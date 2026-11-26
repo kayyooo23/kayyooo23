@@ -1,11 +1,14 @@
-### Hi, I'm Danil
+# Hi, I'm Danil
 
-Learning C++ with the goal of a junior C++ developer role, working toward low-latency/HFT systems long-term. Also building [ClubOS](https://github.com/kayyooo23/corex-showcase), a management system for a PC club.
+I write C++ as part of my software development practice and build [ClubOS (COREX)](https://github.com/kayyooo23/corex-showcase), a management system for PC gaming clubs. I'm working toward a junior C++ role, with a long-term interest in low-latency systems and trading infrastructure.
 
-**Currently studying:** references & pointers, stack/heap memory, manual memory management, recursion and the call stack, threads & concurrency, virtual memory & caching, smart pointers (in progress).
+## C++ practice
 
-- 🧠 [quant-roadmap](https://kayyooo23.github.io/quant-roadmap/) — my public learning tracker: topics, study streak, and progress toward interview readiness
-- 💻 [cpp-practice](https://github.com/kayyooo23/cpp-practice) — LeetCode solutions and small C++ projects, solved independently
-- 🎮 [ClubOS](https://github.com/kayyooo23/corex-showcase) — a real, in-progress system for managing a computer club
+My C++ work combines algorithmic problem solving with systems fundamentals. I focus on how object lifetime, ownership, and memory layout affect program behavior. I'm also exploring concurrency, virtual memory, and caching as part of learning how software behaves under real performance constraints.
 
-Learning in public — this profile reflects where I actually am, not where I'll be.
+- [cpp-practice](https://github.com/kayyooo23/cpp-practice) — my C++ solutions to LeetCode problems.
+- [quant-roadmap](https://kayyooo23.github.io/quant-roadmap/) — my public study tracker for C++, mathematics, probability, and stochastic processes.
+
+## ClubOS (COREX)
+
+I'm building a system that brings workstation availability, bookings, and gaming sessions into one admin dashboard. The project also has a Windows guest interface for club PCs. The [public project overview](https://github.com/kayyooo23/corex-showcase) explains the session workflow, component responsibilities, and development status.
