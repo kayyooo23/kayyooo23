@@ -6,3 +6,7 @@ I'm learning C++ and working toward a junior C++ developer role. My current focu
 
 - [cpp-practice](https://github.com/kayyooo23/cpp-practice) — C++ practice and LeetCode solutions.
 - [quant-roadmap](https://github.com/kayyooo23/quant-roadmap) — My study roadmap for C++, mathematics, probability, and stochastic processes.
+
+## ClubOS (COREX)
+
+[ClubOS (COREX)](https://github.com/kayyooo23/corex-showcase) is my project for managing gaming clubs. The public overview explains how the admin dashboard, server, and Windows client work together.
