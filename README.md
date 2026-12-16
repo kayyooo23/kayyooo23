@@ -1,14 +1,34 @@
 # Hi, I'm Danil
 
-I write C++ as part of my software development practice and build [ClubOS (COREX)](https://github.com/kayyooo23/corex-showcase), a management system for PC gaming clubs. I'm working toward a junior C++ role, with a long-term interest in low-latency systems and trading infrastructure.
+I'm a software development student focused on C++ and systems programming. I'm currently building ClubOS (COREX), a management system for PC gaming clubs.
 
-## C++ practice
+I'm open to C++ internships and junior developer opportunities, with a long-term interest in low-latency systems, fintech, and trading infrastructure.
 
-My C++ work combines algorithmic problem solving with systems fundamentals. I focus on how object lifetime, ownership, and memory layout affect program behavior. I'm also exploring concurrency, virtual memory, and caching as part of learning how software behaves under real performance constraints.
+## Technical focus
 
-- [cpp-practice](https://github.com/kayyooo23/cpp-practice) — my C++ solutions to LeetCode problems.
-- [quant-roadmap](https://kayyooo23.github.io/quant-roadmap/) — my public study tracker for C++, mathematics, probability, and stochastic processes.
+- **C++:** OOP, RAII, memory management, smart pointers, templates, STL, and exception handling.
+- **Algorithms:** data structures, problem solving, and time and space complexity.
+- **Systems programming:** object lifetime, memory layout, virtual memory, caching, and concurrency fundamentals.
+- **Development environment:** Git, GitHub, Linux command line, and GitHub Codespaces.
 
-## ClubOS (COREX)
+## Projects
 
-I'm building a system that brings workstation availability, bookings, and gaming sessions into one admin dashboard. The project also has a Windows guest interface for club PCs. The [public project overview](https://github.com/kayyooo23/corex-showcase) explains the session workflow, component responsibilities, and development status.
+### ClubOS (COREX)
+
+A management system for PC gaming clubs that brings workstation availability, bookings, and gaming sessions into a unified administration dashboard, with a Windows guest interface for club PCs.
+
+### C++ Practice
+
+A collection of C++ solutions to algorithmic problems, focused on developing problem-solving skills and writing efficient, maintainable code.
+
+### [Quant Roadmap](https://kayyooo23.github.io/quant-roadmap/)
+
+My public learning roadmap covering C++, algorithms, mathematics, probability, and stochastic processes.
+
+## Currently learning
+
+- Modern C++ and generic programming
+- Linux development environment
+- Compilation, build systems, and debugging
+- Algorithms and data structures
+- Computer architecture and performance fundamentals
