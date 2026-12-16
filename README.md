@@ -13,9 +13,11 @@ I'm open to C++ internships and junior developer opportunities, with a long-term
 
 ## Projects
 
-### ClubOS (COREX)
+### [ClubOS (COREX)](https://github.com/kayyooo23/ClubOS)
 
 A management system for PC gaming clubs that brings workstation availability, bookings, and gaming sessions into a unified administration dashboard, with a Windows guest interface for club PCs.
+
+The [public project overview](https://github.com/kayyooo23/ClubOS) describes the project architecture, session workflow, component responsibilities, and current development status.
 
 ### C++ Practice
 
