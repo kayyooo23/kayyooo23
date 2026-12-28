@@ -23,6 +23,10 @@ The [public project overview](https://github.com/kayyooo23/ClubOS) describes the
 
 A collection of C++ solutions to algorithmic problems, focused on developing problem-solving skills and writing efficient, maintainable code.
 
+### [btop++ (bug fix practice)](https://github.com/kayyooo23/btop/compare/main...practice/cpu-format)
+
+Worked through a CPU percentage formatting bug with AI guidance. The patch handles rounding and edge cases in the process list and was tested on Linux. It is a practice fix in my fork, not an upstream contribution.
+
 ### [Quant Roadmap](https://kayyooo23.github.io/quant-roadmap/)
 
 My public learning roadmap covering C++, algorithms, mathematics, probability, and stochastic processes.
